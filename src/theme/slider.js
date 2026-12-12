@@ -18,13 +18,12 @@ export default class Demo extends React.PureComponent {
   render() {
     return (
       <Row>
-        <Col span={12}>
+        <Col span={12} style={{ paddingTop: '57px' }}>
           <Carousel
             showArrows={false} dynamicHeight
             autoPlay interval={3000}
             infiniteLoop useKeyboardArrows
-            showThumbs={false} showIndicators
-            showStatus={false}>
+            showThumbs={false} showIndicators>
             <div>
               <img src={header1} alt="Slider No. 1"/>
             </div>
